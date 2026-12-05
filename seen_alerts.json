@@ -186,7 +186,7 @@
   "spacecoin-2": 1796259421.0561457,
   "aurora-near": 1795844491.066721,
   "magic": 1795802174.3735569,
-  "anthropic-xstock": 1796091795.6620116,
+  "anthropic-xstock": 1796450617.3555734,
   "super-iguana": 1795980626.4141786,
   "tagger": 1796004099.9009442,
   "o1-exchange": 1796430388.2026594,
@@ -196,7 +196,7 @@
   "melania-meme": 1796140368.3978777,
   "fight-2": 1796238176.6069531,
   "espresso": 1795971466.126843,
-  "euler": 1796182129.2388918,
+  "euler": 1796450617.3555734,
   "wojak-8": 1796182129.2388918,
   "power-protocol": 1796037273.439864,
   "wojak-5": 1796017261.5869863,
@@ -212,8 +212,8 @@
   "beam-2": 1796099502.2899668,
   "river": 1796313235.9898164,
   "bitlight": 1796107756.3975635,
-  "anthropic-ondo-tokenized-stock": 1796072896.338148,
-  "anthropic-bstocks-tokenized-stock": 1796147105.177202,
+  "anthropic-ondo-tokenized-stock": 1796450617.3555734,
+  "anthropic-bstocks-tokenized-stock": 1796450617.3555734,
   "dexe": 1796080969.2015688,
   "meteora": 1796107756.3975635,
   "official-trump": 1796173659.6191566,
@@ -246,5 +246,6 @@
   "stable-2": 1796388692.182686,
   "sonic-3": 1796388692.182686,
   "merlin-chain": 1796388692.182686,
-  "direxion-daily-semiconductor-bear-3x-shares-etf-rstock": 1796419628.9250169
+  "direxion-daily-semiconductor-bear-3x-shares-etf-rstock": 1796419628.9250169,
+  "zerebro": 1796450617.3555734
 }
