@@ -120,7 +120,7 @@
   "nvidia-ondo-tokenized-stock": 1795511675.6222286,
   "nvidia-robinhood-tokenized-stock": 1795511675.6222286,
   "apriori": 1796076541.4187772,
-  "micron-technology-bstock": 1796853180.7911322,
+  "micron-technology-bstock": 1796900655.0204864,
   "micron-technology-ondo-tokenized-stock": 1795495139.7869956,
   "okzoo": 1795768075.0325735,
   "sk-hynix-bstocks-tokenized-stock": 1795483255.4264972,
@@ -307,8 +307,9 @@
   "banana-for-scale-2": 1796873216.155457,
   "cat-wif-sword-3": 1796853180.7911322,
   "lagrange": 1796873216.155457,
-  "lighter": 1796873216.155457,
+  "lighter": 1796900655.0204864,
   "verona": 1796873216.155457,
   "bio-protocol": 1796873216.155457,
-  "uma": 1796894417.417943
+  "uma": 1796894417.417943,
+  "api3": 1796900655.0204864
 }
